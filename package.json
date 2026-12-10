@@ -1,0 +1,43 @@
+{
+  "name": "flower-shop",
+  "version": "0.8.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:seed": "tsx src/db/seed.ts",
+    "order:status": "tsx src/scripts/order-status.ts",
+    "bonus:adjust": "tsx src/scripts/bonus-adjust.ts",
+    "test:unit": "tsx src/lib/bonus-math.test.ts && tsx src/lib/admin-utils.test.ts && tsx src/lib/admin-guard.test.ts && tsx src/lib/payments/pure.test.ts && tsx src/lib/payments/yookassa.test.ts && tsx src/lib/notify/notify.test.ts && tsx src/lib/notify/smtp.test.ts",
+    "staff:create": "tsx src/scripts/create-staff.ts",
+    "photos:import": "tsx src/scripts/import-photos.ts"
+  },
+  "dependencies": {
+    "@fontsource/cormorant": "5.1.1",
+    "@fontsource/jost": "5.1.1",
+    "dotenv": "^16.4.7",
+    "drizzle-orm": "^0.38.4",
+    "next": "^15.5.29",
+    "pg": "^8.13.1",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "sharp": "0.33.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.7",
+    "@types/pg": "^8.11.10",
+    "@types/react": "19.0.7",
+    "@types/react-dom": "19.0.3",
+    "autoprefixer": "10.4.20",
+    "drizzle-kit": "^0.30.2",
+    "postcss": "8.5.1",
+    "tailwindcss": "3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "5.7.3"
+  }
+}

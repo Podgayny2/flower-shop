@@ -1,0 +1,17 @@
+{
+  "_comment": "Названия — рабочие, по внешнему виду фото. Состав, размер, описание и цена в источнике не указаны, поэтому не заполняются: уточните и впишите в админке. Поле popularity задаёт только порядок показа (больше — выше), отметки «Популярный»/«Новинка» не ставятся.",
+  "products": [
+    { "slug": "kustovye-pionovidnye-rozy", "title": "Букет из кустовых пионовидных роз", "category": "monobukety", "popularity": 90, "images": ["05.png"] },
+    { "slug": "kompozitsiya-v-shlyapnoy-korobke", "title": "Композиция в шляпной коробке", "category": "avtorskie-kompozitsii", "popularity": 85, "images": ["11.png"] },
+    { "slug": "kustovye-rozy-i-evstomy", "title": "Букет из кустовых роз и эустом", "category": "gotovye-bukety", "popularity": 80, "images": ["06.png"] },
+    { "slug": "kompozitsiya-v-sumochke-s-romashkami", "title": "Композиция в сумочке с хризантемами и ранункулюсом", "category": "avtorskie-kompozitsii", "popularity": 78, "images": ["12.png"] },
+    { "slug": "ranunkulyusy-alstromerii-evstomy", "title": "Букет из ранункулюсов, альстромерий и эустом", "category": "gotovye-bukety", "popularity": 75, "images": ["09.png"] },
+    { "slug": "kompozitsiya-s-gerberami-v-sumochke", "title": "Композиция с герберами в сумочке", "category": "avtorskie-kompozitsii", "popularity": 70, "images": ["07.png"] },
+    { "slug": "alstromerii-i-gvozdiki", "title": "Букет из альстромерий и гвоздик", "category": "gotovye-bukety", "popularity": 65, "images": ["10.png"] },
+    { "slug": "kustovye-rozy-i-gvozdiki", "title": "Букет из кустовых роз и гвоздик", "category": "gotovye-bukety", "popularity": 60, "images": ["08.png"] },
+    { "slug": "kompozitsiya-iz-sukhotsvetov", "title": "Композиция из сухоцветов", "category": "avtorskie-kompozitsii", "popularity": 50, "images": ["13.png"] },
+    { "slug": "rozovye-rozy", "title": "Букет из розовых роз", "category": "monobukety", "popularity": 40, "images": ["02.png", "03.png"] },
+    { "slug": "khrizantemy-i-alstromerii", "title": "Букет из хризантем и альстромерий", "category": "gotovye-bukety", "popularity": 30, "images": ["04.png"] },
+    { "slug": "alstromerii-i-solidago", "title": "Букет из альстромерий и солидаго", "category": "gotovye-bukety", "popularity": 20, "images": ["01.png"] }
+  ]
+}
